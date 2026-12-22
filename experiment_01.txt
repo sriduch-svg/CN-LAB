@@ -1,0 +1,175 @@
+
+C:\Users\Sridu>ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::7b3c:b732:de91:700c%47
+   IPv4 Address. . . . . . . . . . . : 172.24.0.1
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+
+Wireless LAN adapter Wi-Fi 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi 5:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : mshome.net
+   Link-local IPv6 Address . . . . . : fe80::9e7b:299c:4866:c563%17
+   IPv4 Address. . . . . . . . . . . : 192.168.137.47
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.137.1
+
+C:\Users\Sridu>ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : John-wick
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter
+   Physical Address. . . . . . . . . : 00-15-5D-FD-72-E5
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::7b3c:b732:de91:700c%47(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.24.0.1(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+   DHCPv6 IAID . . . . . . . . . . . : 788534621
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-AE-AE-56-00-E0-4C-68-F1-E2
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Wireless LAN adapter Wi-Fi 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Qualcomm FastConnect 7800 Wi-Fi 7 High Band Simultaneous (HBS) Network Adapter #2
+   Physical Address. . . . . . . . . : 0A-A3-E8-C2-6F-BD
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Qualcomm FastConnect 7800 Wi-Fi 7 High Band Simultaneous (HBS) Network Adapter #4
+   Physical Address. . . . . . . . . : FA-A3-E8-C2-6F-BD
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi 5:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Qualcomm FastConnect 7800 Wi-Fi 7 High Band Simultaneous (HBS) Network Adapter #5
+   Physical Address. . . . . . . . . : EA-A3-E8-C2-6F-BD
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : mshome.net
+   Description . . . . . . . . . . . : Qualcomm FastConnect 7800 Wi-Fi 7 High Band Simultaneous (HBS) Network Adapter
+   Physical Address. . . . . . . . . : C8-A3-E8-C2-6F-BD
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::9e7b:299c:4866:c563%17(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.137.47(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : 22 December 2026 11:35:22
+   Lease Expires . . . . . . . . . . : 29 December 2026 11:58:48
+   Default Gateway . . . . . . . . . : 192.168.137.1
+   DHCP Server . . . . . . . . . . . : 192.168.137.1
+   DHCPv6 IAID . . . . . . . . . . . : 281584616
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-AE-AE-56-00-E0-4C-68-F1-E2
+   DNS Servers . . . . . . . . . . . : 192.168.137.1
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\Sridu>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\Sridu> ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\Sridu>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=44ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=40ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=48ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=120ms TTL=115
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 40ms, Maximum = 120ms, Average = 63ms
+
+C:\Users\Sridu>nslookup google.comTests DNS name resolution.
+Usage:
+   nslookup [-opt ...]             # interactive mode using default server
+   nslookup [-opt ...] - server    # interactive mode using 'server'
+   nslookup [-opt ...] host        # just look up 'host' using default server
+   nslookup [-opt ...] host server # just look up 'host' using 'server'
+
+C:\Users\Sridu>tracert google.com
+
+Tracing route to google.com [192.178.174.138]
+over a maximum of 30 hops:
+
+  1    13 ms     *       93 ms  John-wick.mshome.net [192.168.137.1]
+  2  John-wick.mshome.net [192.168.137.1]  reports: Destination net unreachable.
+
+Trace complete.
+
+C:\Users\Sridu>getmacDisplays MAC addresses of network interfaces.
+'getmacDisplays' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Sridu>
+
+C:\Users\Sridu>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+C8-A3-E8-C2-6F-BD   \Device\Tcpip_{D06681D4-D749-4E2C-9FE0-3334884EB66C}
+
+C:\Users\Sridu>
